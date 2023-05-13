@@ -1,2 +1,10 @@
+<html>
+<title>Welcome to the wikifletzet</title>
+</head>
+<body>
+<h1>עוגיפלצת</h1> 
+<h2>דיבוק</h2>
+<h3>Berry Inbary</h3>
+
 Welcome to the wikifletzet wiki! <BR>
 BERRY HI 
