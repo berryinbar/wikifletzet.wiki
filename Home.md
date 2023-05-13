@@ -8,3 +8,7 @@
 
 Welcome to the wikifletzet wiki! <BR>
 BERRY HI 
+Welcome to the wikifletzet
+
+</body>
+</html>
