@@ -1,7 +1,6 @@
 <html>
-<title>Welcome to the wikifletzet</title>
-</head>
-<body  
+
+<body  >
 <h1 style="background-color:DodgerBlue;">עוגיפלצת</h1> 
 <h2>דיבוק</h2>
 <h3>Berry Inbary</h3>
