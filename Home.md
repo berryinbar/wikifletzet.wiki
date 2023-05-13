@@ -1,7 +1,11 @@
-<html>
+# # ## ### <html>
 
-
-<body style="background-color:DodgerBlue;" >
+<style>
+body {
+  background-color: #E6E6FA;
+}
+</style>
+<body  style="background-color:DodgerBlue;" >
 <h1 style="background-color:DodgerBlue;">Hello World</h1>
 <h1 style="background-color:DodgerBlue;">עוגיפלצת</h1> 
 <h2>דיבוק</h2>
